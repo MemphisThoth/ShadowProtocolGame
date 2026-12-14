@@ -1,0 +1,5 @@
+Need the catalog for weapons and equipment.
+Need the catlog of talents.
+NEed to add derived attributes.
+Need a section for psychic powers.
+Add Psychic points to the list of advancemnt rules
